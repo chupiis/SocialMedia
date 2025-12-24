@@ -1,0 +1,21 @@
+{
+    "users": [
+        {
+            "username": "chupiis",
+            "password_hash": "05744ee6ac5e4d4d6fe17c3a30ff222ac662743a1753c992914ca8a034ae9f66",
+            "posts": [
+                {
+                    "author": "chupiis",
+                    "content": "Hello",
+                    "likes": 1,
+                    "comments": [
+                        {
+                            "author": "chupiis",
+                            "content": "hi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
